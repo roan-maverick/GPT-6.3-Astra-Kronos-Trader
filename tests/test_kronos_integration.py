@@ -1,3 +1,4 @@
+# Edited manually.
 """Integration with the real Kronos code, using a tiny randomly initialised network.
 
 It checks the plumbing that matters: KronosEngine draws N independent futures through

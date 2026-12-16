@@ -1,3 +1,4 @@
+# Edited manually.
 """Command line: astra-kronos <command> [options]
 
   setup      download the Kronos source and model weights, report the device

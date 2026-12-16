@@ -1,3 +1,4 @@
+# Edited manually.
 """Risk rules that no model can override.
 
 GPT-6.3 Astra may approve, shrink, tighten or reject a trade. It may not flip the side,

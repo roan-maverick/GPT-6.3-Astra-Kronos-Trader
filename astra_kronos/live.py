@@ -1,3 +1,4 @@
+# Edited manually.
 """The live paper-trading loop: wake at every candle close, forecast, decide, alert."""
 
 from __future__ import annotations

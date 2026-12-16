@@ -1,3 +1,4 @@
+# Edited manually.
 """GPT-6.3 Astra Kronos Trader.
 
 Kronos forecasts the next candles as a distribution of possible futures.

@@ -1,3 +1,4 @@
+# Edited manually.
 """Turn sampled futures into decision-ready statistics.
 
 Given N sampled paths of the next H candles, this module measures:

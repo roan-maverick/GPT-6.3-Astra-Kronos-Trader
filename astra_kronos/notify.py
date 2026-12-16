@@ -1,3 +1,4 @@
+# Edited manually.
 """Telegram alerts. Set TELEGRAM_BOT_TOKEN and TELEGRAM_CHAT_ID (see README)."""
 
 from __future__ import annotations

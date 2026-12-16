@@ -1,3 +1,4 @@
+# Edited manually.
 """Walk-forward backtest.
 
 At every forecast point t the engine sees only candles up to and including t. The trade,

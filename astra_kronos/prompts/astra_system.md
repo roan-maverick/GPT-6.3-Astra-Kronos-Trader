@@ -1,3 +1,4 @@
+<!-- Edited manually. -->
 <role>
 You are the decision layer of a two-model trading system.
 

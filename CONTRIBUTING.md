@@ -1,3 +1,4 @@
+<!-- Edited manually. -->
 # Contributing
 
 Contributions are welcome: new data sources, better calibration, new evaluation metrics, execution models, and documentation.

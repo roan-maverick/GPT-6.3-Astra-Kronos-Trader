@@ -1,3 +1,4 @@
+<!-- Edited manually. -->
 <div align="center">
 
 # GPT-6.3 Astra Kronos Trader
@@ -10,6 +11,8 @@
 ![License](https://img.shields.io/badge/license-MIT-green)
 ![Kronos](https://img.shields.io/badge/forecaster-Kronos-2962ff)
 ![GPT-6.3 Astra](https://img.shields.io/badge/decision-GPT--6.3%20Astra-111111)
+
+<img src="docs/screenshot.jpg" alt="BTCUSDT 1h chart with Kronos futures, a GPT-6.3 Astra LONG decision, and the live log" width="100%">
 
 </div>
 

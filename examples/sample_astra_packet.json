@@ -1,4 +1,5 @@
 {
+  "_comment": "Edited manually.",
   "_note": "Format example generated from synthetic candles. Not a real forecast.",
   "schema": "astra-kronos/forecast-v1",
   "asset": "ASSET (anonymized)",

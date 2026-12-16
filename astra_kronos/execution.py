@@ -1,3 +1,4 @@
+# Edited manually.
 """Bar-by-bar fills shared by the backtester and the paper trader, so both behave alike.
 
 Conservative conventions:

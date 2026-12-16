@@ -1,3 +1,4 @@
+# Edited manually.
 """Self-contained HTML views built on TradingView's open-source Lightweight Charts.
 
 * render_forecast: real candles, the Kronos cone (p10/p25/p50/p75/p90), a sample of the

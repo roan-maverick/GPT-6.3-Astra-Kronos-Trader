@@ -1,3 +1,4 @@
+<!-- Edited manually. -->
 # Security policy
 
 ## Reporting

@@ -1,3 +1,4 @@
+# Edited manually.
 """Core tests (numpy and pandas only): python -m unittest discover -s tests -v"""
 
 from __future__ import annotations

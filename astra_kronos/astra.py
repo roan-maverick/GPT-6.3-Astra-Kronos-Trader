@@ -1,3 +1,4 @@
+# Edited manually.
 """GPT-6.3 Astra client.
 
 Sends one forecast packet, receives one decision that is guaranteed to match

@@ -1,3 +1,4 @@
+<!-- Edited manually. -->
 # Methodology
 
 This document defines every number the system produces, so a reader can verify it from the code.

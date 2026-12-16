@@ -1,3 +1,4 @@
+# Edited manually.
 """Forecast engines: draw many possible futures for the next candles.
 
 `KronosEngine` wraps the official Kronos model. Kronos's own `predict(..., sample_count=N)`

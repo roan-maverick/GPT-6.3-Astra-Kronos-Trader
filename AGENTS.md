@@ -1,3 +1,4 @@
+<!-- Edited manually. -->
 # AGENTS.md
 
 Instructions for GPT-6.3 Astra in Codex, and for any coding agent working in this repository.

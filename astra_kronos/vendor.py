@@ -1,3 +1,4 @@
+# Edited manually.
 """Locate or download the official Kronos source code.
 
 Kronos (https://github.com/shiyu-coder/Kronos, MIT License) is not published on PyPI.

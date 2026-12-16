@@ -1,3 +1,4 @@
+# Edited manually.
 """Scoring: how good were the trades, and how good were the forecasts themselves."""
 
 from __future__ import annotations

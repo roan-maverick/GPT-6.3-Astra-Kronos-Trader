@@ -1,3 +1,4 @@
+# Edited manually.
 """The quant layer: turn a forecast into at most one trade candidate.
 
 Rules, in order:

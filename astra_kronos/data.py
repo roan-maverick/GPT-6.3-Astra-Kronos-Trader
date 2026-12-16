@@ -1,3 +1,4 @@
+# Edited manually.
 """Market data: Binance public klines (no account, no key) and CSV files.
 
 Every loader returns a DataFrame with these columns, oldest row first:

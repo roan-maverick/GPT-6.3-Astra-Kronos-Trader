@@ -1,3 +1,4 @@
+# Edited manually.
 """One decision, end to end: candles -> Kronos futures -> statistics -> quant candidate
 -> GPT-6.3 Astra review -> risk rules -> final plan."""
 

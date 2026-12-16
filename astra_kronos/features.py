@@ -1,3 +1,4 @@
+# Edited manually.
 """Classic indicators computed from the history. They give GPT-6.3 Astra context
 that the forecast alone does not carry (where price sits, how stretched it is)."""
 
