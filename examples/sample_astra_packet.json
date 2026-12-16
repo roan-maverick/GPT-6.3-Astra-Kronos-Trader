@@ -1,0 +1,216 @@
+{
+  "_note": "Format example generated from synthetic candles. Not a real forecast.",
+  "schema": "astra-kronos/forecast-v1",
+  "asset": "ASSET (anonymized)",
+  "interval": "1h",
+  "as_of": "T0",
+  "price_scale": "rebased: last close = 100",
+  "forecaster": {
+    "engine": "kronos",
+    "paths": 100,
+    "horizon_bars": 24
+  },
+  "distribution": {
+    "p_up": 0.77,
+    "agreement": 0.54,
+    "signal_to_noise": 0.86745,
+    "expected_return_pct": 3.5431,
+    "median_return_pct": 3.8226,
+    "terminal_return_quantiles_pct": {
+      "q05": -3.1678,
+      "q10": -1.1531,
+      "q25": 0.23025,
+      "q50": 3.8226,
+      "q75": 6.6654,
+      "q90": 8.0565,
+      "q95": 9.6179
+    },
+    "forecast_vol_pct": 3.925,
+    "realized_vol_pct_same_horizon": 3.8146,
+    "vol_ratio": 1.029,
+    "regime": "TRENDING_UP",
+    "range_high_p90": 108.83,
+    "range_low_p10": 94.66,
+    "cone": [
+      {
+        "step": 6,
+        "p10": 97.602,
+        "p50": 101.1,
+        "p90": 103.15
+      },
+      {
+        "step": 12,
+        "p10": 97.532,
+        "p50": 101.45,
+        "p90": 105.36
+      },
+      {
+        "step": 24,
+        "p10": 98.847,
+        "p50": 103.82,
+        "p90": 108.06
+      }
+    ]
+  },
+  "long_bracket": {
+    "entry": 100.0,
+    "stop": 98.091,
+    "target": 103.82,
+    "target_r": 2.0,
+    "p_target_first": 0.55,
+    "p_stop_first": 0.37,
+    "p_neither": 0.08,
+    "p_plus_1r_before_stop": 0.69,
+    "ev_r_net": 0.72377,
+    "cost_r": 0.073355,
+    "median_favorable_excursion_atr": 4.4319,
+    "median_adverse_excursion_atr": 1.0912,
+    "median_bars_to_target": 10.0
+  },
+  "short_bracket": {
+    "entry": 100.0,
+    "stop": 101.91,
+    "target": 96.183,
+    "target_r": 2.0,
+    "p_target_first": 0.17,
+    "p_stop_first": 0.78,
+    "p_neither": 0.05,
+    "p_plus_1r_before_stop": 0.3,
+    "ev_r_net": -0.51532,
+    "cost_r": 0.073355,
+    "median_favorable_excursion_atr": 1.0912,
+    "median_adverse_excursion_atr": 4.4319,
+    "median_bars_to_target": 9.0
+  },
+  "quant_candidate": {
+    "side": "LONG",
+    "entry": 100.0,
+    "stop": 98.091,
+    "target": 103.82,
+    "target_r": 2.0,
+    "p_target_first": 0.55,
+    "p_stop_first": 0.37,
+    "ev_r_net": 0.72377,
+    "direction_prob": 0.77,
+    "quant_confidence": 68
+  },
+  "market_context": {
+    "last_close": 100.0,
+    "atr": 1.2723,
+    "atr_pct": 1.2723,
+    "ema_20": 96.528,
+    "ema_50": 92.604,
+    "ema_200": 83.751,
+    "ema_stack": "BULLISH",
+    "distance_from_ema20_atr": 2.729,
+    "rsi_14": 75.449,
+    "change_last_24_bars_pct": 10.25,
+    "relative_volume": 1.1434,
+    "range_high_100": 100.85,
+    "range_low_100": 78.557
+  },
+  "recent_candles": {
+    "columns": [
+      "open",
+      "high",
+      "low",
+      "close",
+      "relative_volume"
+    ],
+    "rows": [
+      [
+        97.7,
+        98.367,
+        97.636,
+        98.0,
+        1.2466
+      ],
+      [
+        97.989,
+        98.479,
+        96.849,
+        96.959,
+        0.69079
+      ],
+      [
+        97.101,
+        97.248,
+        96.102,
+        96.164,
+        0.83371
+      ],
+      [
+        96.075,
+        96.164,
+        94.433,
+        95.178,
+        0.91103
+      ],
+      [
+        95.303,
+        97.18,
+        94.981,
+        96.513,
+        2.3184
+      ],
+      [
+        96.436,
+        96.817,
+        95.713,
+        95.976,
+        0.83695
+      ],
+      [
+        95.958,
+        97.093,
+        95.788,
+        97.043,
+        0.75715
+      ],
+      [
+        97.108,
+        97.676,
+        96.858,
+        97.616,
+        1.2668
+      ],
+      [
+        97.665,
+        99.227,
+        97.492,
+        99.084,
+        0.78796
+      ],
+      [
+        99.106,
+        100.85,
+        98.679,
+        100.0,
+        1.0278
+      ],
+      [
+        99.87,
+        100.04,
+        99.221,
+        100.04,
+        0.38623
+      ],
+      [
+        100.07,
+        100.25,
+        99.89,
+        100.0,
+        1.0716
+      ]
+    ]
+  },
+  "rules": {
+    "risk_per_trade_pct": 1.0,
+    "stop_atr": 1.5,
+    "target_r": 2.0,
+    "allowed_sides": [
+      "LONG",
+      "SHORT"
+    ]
+  }
+}

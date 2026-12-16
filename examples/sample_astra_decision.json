@@ -1,0 +1,17 @@
+{
+  "_note": "Illustrative GPT-6.3 Astra reply to examples/sample_astra_packet.json. Format example, not a real decision.",
+  "decision": "LONG",
+  "confidence": 56,
+  "size_multiplier": 0.6,
+  "stop": 99.15,
+  "target": null,
+  "path_read": "77% of 100 paths finish higher with a median of +3.8%, and even the 25th percentile is slightly positive, so the edge is broad rather than carried by a few extreme paths. Target-first odds of 55% against 37% stop-first give +0.72R after costs.",
+  "context_read": "EMA 20 > 50 > 200 confirms the trend, but price is 2.7 ATR above EMA 20 with RSI 75 after a 10% run in 24 candles, pressing the top of the 100-candle range.",
+  "thesis": "Trend continuation is the likelier outcome, but the entry is stretched, so take it at 60% size with the stop just under the last two candles' lows at 99.15.",
+  "risks": [
+    "Overextended: a pullback to EMA 20 near 96.5 would stop the trade before any continuation",
+    "Price is at the 100-candle high, where breakouts often retest first",
+    "Volume on the last candles is mixed (0.39x to 1.07x average)"
+  ],
+  "invalidation": "A close back below 99.15, under the lows of the last two candles"
+}

@@ -1,0 +1,32 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "decision",
+    "confidence",
+    "size_multiplier",
+    "stop",
+    "target",
+    "path_read",
+    "context_read",
+    "thesis",
+    "risks",
+    "invalidation"
+  ],
+  "properties": {
+    "decision": {
+      "type": "string",
+      "enum": ["LONG", "SHORT", "WAIT", "SKIP"],
+      "description": "LONG or SHORT approves the quant candidate on that side. WAIT means not yet. SKIP means no trade."
+    },
+    "confidence": { "type": "integer", "description": "0 to 100" },
+    "size_multiplier": { "type": "number", "description": "0 to 1. Scales the position size computed by the risk engine." },
+    "stop": { "type": ["number", "null"], "description": "Optional tighter stop, in the packet's price scale. Null keeps the quant stop." },
+    "target": { "type": ["number", "null"], "description": "Optional target, in the packet's price scale. Null keeps the quant target." },
+    "path_read": { "type": "string", "description": "What the distribution of futures says, in one or two sentences" },
+    "context_read": { "type": "string", "description": "What the recent candles and indicators say, in one or two sentences" },
+    "thesis": { "type": "string", "description": "Why this decision, in one or two sentences" },
+    "risks": { "type": "array", "items": { "type": "string" }, "description": "Up to three" },
+    "invalidation": { "type": "string", "description": "The price action that would prove the decision wrong" }
+  }
+}
