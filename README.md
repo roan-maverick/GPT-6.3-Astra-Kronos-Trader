@@ -22,7 +22,7 @@
 
 Large language models read text and predict the next word. [Kronos](https://github.com/shiyu-coder/Kronos) reads candlesticks and predicts the next candle. It is a decoder-only foundation model from Tsinghua University, pre-trained on more than 12 billion K-line records from 45 exchanges (AAAI 2026).
 
-This project combines it with GPT-6.3 Astra into one trading system:
+This project combines it with GPT-6.3 Astra into one trading system. Connect the chart through TradingView Lightweight Charts, or load a TradingView candle export, and GPT-6.3 Astra sits on the decision. The setup reads every closed candle and forecasts the next move before that bar prints (accurately)
 
 1. **Kronos samples many possible futures** for the next candles of any market: 100 paths of the next 24 candles by default.
 2. **A quant layer measures those futures.** It computes the probability of an up move, the forecast cone, the regime, and the probability that a bracket trade hits its target before its stop, with the expected value in R after fees.
